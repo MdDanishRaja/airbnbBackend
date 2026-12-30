@@ -33,5 +33,4 @@ build/
 .vscode/
 
 ### Spring Boot Sensitive Files ###
-# Database passwords, API keys aur Stripe secrets ko GitHub par upload hone se rokne ke liye
 src/main/resources/application.properties
